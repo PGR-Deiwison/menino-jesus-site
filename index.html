@@ -1,135 +1,181 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Otimizado para Escola Local -->
+    <meta name="description" content="Escola de Educação Básica Menino Jesus em Maceió, AL. Oferecemos Educação Infantil e Ensino Fundamental de qualidade com ambiente seguro e acolhedor. Matricule seu filho!">
+    <meta name="keywords" content="escola em maceió, escola menino jesus, educação infantil maceió, ensino fundamental, colégio tabuleiro dos martins">
+    
+    <!-- Ícones e Fontes Externas -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
-    <title>Escola Menino Jesus</title>
+    <title>Escola Menino Jesus | Maceió AL</title>
 </head>
 <body>
-    <!-- Header -->
+
+    <!-- HEADER / MENU DE NAVEGAÇÃO -->
     <header>
         <div class="header-container">
-            <nav>
+            <div class="logo-box">
+                <img src="imagens/logo.jfif" alt="Logo Escola Menino Jesus" class="logo-img-nav">
+                <span class="logo-title">Escola de Educação Básica Menino Jesus</span>
+            </div>
+            <nav class="menu-nav">
                 <ul>
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#secretaria">Secretaria Virtual</a></li>
                     <li><a href="#contato">Contato</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <!-- Banner Hero -->
-    <section class="hero">
-        <div class="hero-content">
+    <main>
+        <!-- BANNER HERO (TOPO DO SITE) -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
                 <img src="imagens/logo.jfif" alt="Logo Escola Menino Jesus" class="logo-img">
-            <h1>Bem-vindo à Escola Menino Jesus</h1>
-            <p>Educação de qualidade para um futuro brilhante</p>
-        </div>
-    </section>
+                <h1>Bem-vindo à Escola Menino Jesus</h1>
+                <p>Educação de qualidade para um futuro brilhante e transformador</p>
+                <a href="https://wa.me." target="_blank" class="btn-hero-escola">Fale Conosco / Matrículas <i class="bi bi-whatsapp"></i></a>
+            </div>
+        </section>
 
-    <!-- Seção Sobre -->
-    <section id="sobre" class="section">
-        <div class="container">
-            <h2 class="section-title">Sobre Nossa Escola</h2>
-            <div class="cards-grid">
-                <div class="card">
-                    <div class="card-header">
-                        <h3>📚 Educação de Qualidade</h3>
-                    </div>
-                    <div class="card-body">
-                        <p>Oferecemos um ensino de excelência com metodologia moderna e professores qualificados.</p>
-                    </div>
-                </div>
+        <!-- SEÇÃO SOBRE -->
+        <section id="sobre" class="section-sobre">
+            <div class="container">
+                <h2 class="section-title">Sobre Nossa Escola</h2>
+                <p class="section-subtitle">Formando cidadãos conscientes e preparados para a vida há anos na região de Maceió.</p>
                 
-                <div class="card">
-                    <div class="card-header">
-                        <h3>👥 Comunidade Acolhedora</h3>
+                <div class="cards-grid">
+                    <div class="card-escola">
+                        <div class="card-escola-icon">
+                            <i class="bi bi-book"></i>
+                        </div>
+                        <h3>Educação de Qualidade</h3>
+                        <p>Oferecemos um ensino de excelência com metodologia moderna, material didático atualizado e professores altamente qualificados e dedicados.</p>
                     </div>
-                    <div class="card-body">
-                        <p>Um ambiente seguro e acolhedor onde cada aluno é valorizado e estimulado a crescer.</p>
+                    
+                    <div class="card-escola">
+                        <div class="card-escola-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h3>Comunidade Acolhedora</h3>
+                        <p>Um ambiente seguro, monitorado e acolhedor onde cada aluno é valorizado individualmente e estimulado a crescer com respeito.</p>
                     </div>
-                </div>
 
-                <div class="card">
-                    <div class="card-header">
-                        <h3>🌟 Desenvolvimento Integral</h3>
-                    </div>
-                    <div class="card-body">
-                        <p>Desenvolvemos as habilidades acadêmicas, sociais e emocionais de nossos alunos.</p>
+                    <div class="card-escola">
+                        <div class="card-escola-icon">
+                            <i class="bi bi-star"></i>
+                        </div>
+                        <h3>Desenvolvimento Integral</h3>
+                        <p>Desenvolvemos as habilidades acadêmicas, sociais, culturais e emocionais de nossos alunos, preparando-os para o futuro.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Seção Destaque -->
-    <section class="container">
-        <div class="highlight-section">
-            <h2>Nossa Missão</h2>
-            <p>
-                A Escola Menino Jesus existe para oferecer uma educação transformadora, preparando 
-                os alunos não apenas para os desafios acadêmicos, mas para a vida em sociedade.
-            </p>
-            <p>
-                Acreditamos no potencial de cada aluno e nos dedicamos a criar um ambiente onde 
-                possam desenvolver suas habilidades e construir seu futuro com confiança.
-            </p>
-        </div>
-    </section>
+        <!-- SEÇÃO DESTAQUE / MISSÃO -->
+        <section class="mission-section">
+            <div class="container-mission">
+                <h2>Nossa Missão</h2>
+                <div class="line-decor"></div>
+                <p>
+                    A Escola Menino Jesus existe para oferecer uma educação transformadora, preparando 
+                    os alunos não apenas para os desafios acadêmicos, mas para a vida em sociedade.
+                </p>
+                <p>
+                    Acreditamos no potencial único de cada estudante e nos dedicamos diariamente a criar um ambiente onde 
+                    possam desenvolver suas habilidades, descobrir seus talentos e construir seu futuro com total confiança.
+                </p>
+            </div>
+        </section>
 
-    <!-- Seção Cursos -->
-    <section id="cursos" class="section">
-        <div class="container">
-            <h2 class="section-title">Nossos Cursos</h2>
-            <div class="cards-grid">
-                <div class="card">
-                    <div class="card-header">
+        <!-- SEÇÃO CURSOS -->
+        <section id="cursos" class="section-cursos">
+            <div class="container">
+                <h2 class="section-title">Nossos Segmentos</h2>
+                <p class="section-subtitle">Oferecemos a base educacional sólida que seu filho precisa em cada etapa do crescimento.</p>
+                
+                <div class="cards-grid">
+                    <div class="card-escola-curso">
                         <h3>Educação Infantil</h3>
+                        <p>Turmas do Maternal, Jardim I e Jardim II com atividades lúdicas, pedagógicas e psicomotoras projetadas para o desenvolvimento saudável das crianças pequenas.</p>
                     </div>
-                    <div class="card-body">
-                        <p>Turmas de Pré I e Pré II com atividades lúdicas e pedagógicas.</p>
-                    </div>
-                </div>
 
-                <div class="card">
-                    <div class="card-header">
+                    <div class="card-escola-curso">
                         <h3>Ensino Fundamental</h3>
+                        <p>Do 1º ao 5º ano com base curricular nacional forte, acompanhamento psicopedagógico e uma rotina que estimula o raciocínio lógico.</p>
                     </div>
-                    <div class="card-body">
-                        <p>Do 1º ao 5º ano com base curricular forte e atividades extracurriculares.</p>
+
+                    <div class="card-escola-curso">
+                        <h3>Atividades Extras</h3>
+                        <p>Aulas dinâmicas de judô, ballet e introdução à informática, garantindo uma formação completa e estimulante fora das salas comuns.</p>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="card">
-                    <div class="card-header">
-                        <h3>Atividades Extras</h3>
-                    </div>
-                    <div class="card-body">
-                        <p>Aulas de judô, ballet e informática para desenvolvimento integral.</p>
-                    </div>
+        <!-- NOVA SEÇÃO MATADOR: SECRETARIA VIRTUAL (Resolve a necessidade do cliente sem Back-end) -->
+        <section id="secretaria" class="section-secretaria">
+            <div class="container">
+                <h2 class="section-title">Secretaria Virtual & Atendimento</h2>
+                <p class="section-subtitle">Acesso rápido aos serviços escolares. Clique no setor desejado para atendimento direto via WhatsApp.</p>
+                
+                <div class="secretaria-grid">
+                    <a href="https://wa.me." target="_blank" class="btn-secretaria-card">
+                        <i class="bi bi-file-earmark-text"></i>
+                        <h4>Secretaria Geral</h4>
+                        <p>Matrículas, transferências e documentos</p>
+                    </a>
+
+                    <a href="https://wa.me." target="_blank" class="btn-secretaria-card">
+                        <i class="bi bi-journal-check"></i>
+                        <h4>Notas, Faltas e Boletins</h4>
+                        <p>Espaço para pais e responsáveis</p>
+                    </a>
+
+                    <a href="https://wa.me." target="_blank" class="btn-secretaria-card">
+                        <i class="bi bi-credit-card"></i>
+                        <h4>Setor Financeiro</h4>
+                        <p>Segunda via de boletos e mensalidades</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER / CONTATO COMPLETO -->
+    <footer id="contato">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>Escola de Educação Básica Menino Jesus</h3>
+                <p><i class="bi bi-geo-alt-fill"></i> Av. Maceió, 338 - Tabuleiro dos Martins, Maceió - AL, 57070-000</p>
+                <p><i class="bi bi-telephone-fill"></i> (82) 3324-4129</p>
+                <p><i class="bi bi-envelope-fill"></i> contato@menino-jesus.com.br</p>
+            </div>
+            
+            <div class="footer-social-box">
+                <h4>Nossas Redes Sociais</h4>
+                <div class="social-links-escola">
+                    <a href="https://www.facebook.com/profile.php?id=100035350585935" target="_blank" title="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com/escolameninojesus338/" target="_blank" title="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="https://wa.me" target="_blank" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
                 </div>
             </div>
         </div>
-    </section>
 
-    <!-- Footer -->
-    <footer id="contato">
-        <div class="footer-content">
-            <h3>Escola de Educação Básica Menino Jesus</h3>
-            <p>📍 Av. Maceió, 338 - Tabuleiro dos Martins, Maceió - AL, 57000-000</p>
-            <p>📱 (82) 3324-4129 | 📧 contato@menino-jesus.com.br</p>
-            
-            <div class="footer-links">
-                <a href="https://www.facebook.com/profile.php?id=100035350585935">Facebook</a>
-                <a href="https://www.instagram.com/escolameninojesus338/">Instagram</a>
-                <a href="#">WhatsApp</a>
-            </div>
-
-            <div class="footer-bottom">
-                <p>&copy; 2025 Escola Menino Jesus. Todos os direitos reservados. Criado por EVLux Digital</p>
-            </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Escola Menino Jesus. Todos os direitos reservados.</p>
+            <p class="signature">Desenvolvido com excelência profissional por <a href="https://evluxdigital.com.br" target="_blank">EVLux Digital</a></p>
         </div>
     </footer>
 </body>
